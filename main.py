@@ -3,8 +3,8 @@
 import os
 
 ENTRY = (
-    "Out of office until Monday — emergencies go to my houseplant; "
-    "it has full authority, zero inbox, and hasn't blinked since 2019."
+    "Out of office until Monday. For urgent matters, please panic "
+    "in an orderly fashion and I'll review the panic in chronological order."
 )
 
 
